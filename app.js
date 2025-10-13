@@ -1,11 +1,11 @@
 const express = require('express');
 const app = express();
 const dbconect = require ('./config/db');
-const imagRoutes = require ('./routes/img')
+//const imagRoutes = require ('./routes/img')
 
 
 app.use(express.json());
-app.use(imagRoutes);
+//app.use(imagRoutes);
 
 console.log (dbconect)
 
